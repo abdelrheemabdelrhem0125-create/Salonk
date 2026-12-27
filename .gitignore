@@ -1,0 +1,34 @@
+# ملفات الجلسات
+admin_cookie.txt
+salon_cookie.txt
+salon_admin_cookie.txt
+
+# الإعدادات والأسرار المحلية
+.env
+.env.*
+config/local.php
+
+# الملفات المؤقتة
+tmp/*
+!tmp/.htaccess
+
+# ملفات التخزين
+storage/*
+!storage/.htaccess
+
+# السجلات والنسخ الاحتياطية
+*.log
+*.bak
+*.backup
+*.old
+
+# المفاتيح والشهادات
+*.pem
+*.key
+*.p12
+*.pfx
+
+# قواعد البيانات المحلية
+*.sqlite
+*.sqlite3
+*.db
